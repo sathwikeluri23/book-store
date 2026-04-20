@@ -1,0 +1,49 @@
+.book-list-page {
+  min-height: 100vh;
+  background: #fff8f0;
+}
+
+.book-list-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+.search-section {
+  margin-bottom: 28px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 420px;
+  height: 46px;
+  padding: 0 18px;
+  border: 1px solid #d7b08a;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #4b2e2b;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #a07a58;
+}
+
+.search-input:focus {
+  border-color: #e16a54;
+  box-shadow: 0 0 0 3px rgba(225, 106, 84, 0.15);
+}
+
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.book-info {
+  list-style-type: none;
+  width: 100%;
+}

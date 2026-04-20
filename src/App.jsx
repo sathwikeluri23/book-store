@@ -1,6 +1,6 @@
-import { useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import Home from './components/Home';
+import BookList from './components/BookList';
 
 import './App.css';
 
@@ -9,7 +9,8 @@ const App = () => {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* <Route path="/books" element={<BookList />} />
+        <Route path="/books" element={<BookList />} />
+        {/*
         <Route path="/books/:id" element={<BookDetails />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/checkout" element={<Checkout />} />

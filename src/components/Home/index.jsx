@@ -1,7 +1,13 @@
 import Header from '../Header';
 import './index.css';
+import { useNavigate } from 'react-router';
 
 const Home = () => {
+  const navigate = useNavigate();
+
+  const handleExploreMore = () => {
+    navigate('/books');
+  };
   return (
     <div className="home-bg">
       <Header />
@@ -16,7 +22,7 @@ const Home = () => {
             delivery and personalized recommendations to fuel your reading
             passion.
           </p>
-          <button>Explore Now </button>
+          <button onClick={handleExploreMore}>Explore More</button>
         </div>
       </div>
     </div>
