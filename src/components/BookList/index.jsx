@@ -9,11 +9,15 @@ const BookList = () => {
 
   useEffect(() => {
     const getBookList = async () => {
-      const apiUrl = '';
-      const responce = await fetch(apiUrl);
-      const fet;
+      const apiUrl = 'https://www.jsonkeeper.com/b/L7NKO';
+      const response = await fetch(apiUrl);
+      const data = await response.json();
+      setBookList(data);
     };
-  });
+
+    getBookList();
+  }, []);
+
   return (
     <div className="book-list-page">
       <Header />
@@ -26,12 +30,11 @@ const BookList = () => {
           />
         </div>
         <ul className="book-list">
-          <li className="book-info">
-            <BookItem />
-          </li>
-          <li className="book-info">
-            <BookItem />
-          </li>
+          {bookList.map(eachBook => (
+            <li className="book-info" key={eachBook.uniqueId}>
+              <BookItem bookObj={eachBook} />
+            </li>
+          ))}
         </ul>
       </div>
     </div>
